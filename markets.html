@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find farmers' markets in Bridgeport by neighborhood, day, or SNAP benefits, plus the weekly market schedule.">
+  <meta name="keywords" content="Bridgeport farmers markets, market schedule, SNAP doubling, local food">
+  <meta name="author" content="Luis Quechol Arias, Roberto Gonzalez, Valens Bayard">
+  <title>Organic Roots | Markets</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="index.html"><span class="logo-dot"></span> Organic Roots</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a class="current" href="markets.html">Markets</a>
+        <a href="map.html">Map</a>
+        <a href="connect.html">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="page-top">
+        <div class="banner" style="--photo: url('images/market-couple.jpg')">
+          <span class="badge glass">Market Guide</span>
+          <h1>Find a farmers' market.</h1>
+          <p>Search farmers' markets in Bridgeport by neighborhood, day, or benefits accepted.</p>
+        </div>
+
+        <div class="card search-box">
+          <label for="market-search">Search markets</label>
+          <input id="market-search" type="text" placeholder="Example: black rock, saturday, snap">
+          <div class="chips">
+            <button type="button" class="chip" data-filter="">All</button>
+            <button type="button" class="chip" data-filter="weekday">Weekday</button>
+            <button type="button" class="chip" data-filter="weekend">Weekend</button>
+            <button type="button" class="chip" data-filter="doubling">SNAP doubling</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="note">
+        Markets are seasonal (summer to fall). Days and hours come from the
+        <a class="link" href="https://portal.ct.gov/-/media/doag/adarc/farmers-markets/2024/farmers-markets.pdf" target="_blank" rel="noopener">CT Department of Agriculture market list ↗</a>,
+        so check before you go. See them on the <a class="link" href="map.html">interactive map</a>.
+      </p>
+    </section>
+
+    <section class="section tight">
+      <!-- data-info holds the words the search box looks for -->
+      <div class="grid-3">
+        <article class="card market-card fade" data-info="downtown bank street mclevy green thursday weekday snap ebt doubling senior">
+          <div class="card-top">
+            <span class="small-title">Thursday · 10:30 AM–2 PM</span>
+            <span class="area">Downtown</span>
+          </div>
+          <a class="thumb-link" href="images/market-shoppers.jpg" target="_blank" title="Open full-size photo">
+            <img class="thumb" src="images/market-shoppers-thumb.jpg" alt="Shoppers choosing fresh vegetables at an outdoor market" width="360" height="240">
+          </a>
+          <h2>Downtown Bridgeport Farmers Market</h2>
+          <p>McLevy Green, 102 Bank Street. Fresh local food in the heart of downtown, July to October.</p>
+          <div class="tags"><span class="tag">SNAP/EBT</span> <span class="tag">Benefit doubling</span> <span class="tag">Senior FMNP</span></div>
+        </article>
+
+        <article class="card market-card fade" data-info="east side east main street wednesday weekday snap ebt doubling senior">
+          <div class="card-top">
+            <span class="small-title">Wednesday · 10 AM–2 PM</span>
+            <span class="area">East Side</span>
+          </div>
+          <a class="thumb-link" href="images/farmer-stand.jpg" target="_blank" title="Open full-size photo">
+            <img class="thumb" src="images/farmer-stand-thumb.jpg" alt="A farmer serving customers at a produce stand" width="360" height="240">
+          </a>
+          <h2>East Side Farmers Market</h2>
+          <p>752 East Main Street. A neighborhood market bringing fresh food to the East Side, July to October.</p>
+          <div class="tags"><span class="tag">SNAP/EBT</span> <span class="tag">Benefit doubling</span> <span class="tag">Senior FMNP</span></div>
+        </article>
+
+        <article class="card market-card fade" data-info="black rock st. ann's field brewster street saturday weekend snap ebt senior">
+          <div class="card-top">
+            <span class="small-title">Saturday · 9 AM–1 PM</span>
+            <span class="area">Black Rock</span>
+          </div>
+          <a class="thumb-link" href="images/market-couple.jpg" target="_blank" title="Open full-size photo">
+            <img class="thumb" src="images/market-couple-thumb.jpg" alt="Two shoppers choosing squash at a farmers market" width="360" height="240">
+          </a>
+          <h2>Farmers' Market of Black Rock</h2>
+          <p>St. Ann's Field, 481 Brewster Street. A Saturday morning market, June to October.</p>
+          <div class="tags"><span class="tag">SNAP/EBT</span> <span class="tag">Senior FMNP</span></div>
+        </article>
+      </div>
+
+      <div id="no-results" class="card empty" hidden>
+        <h3>No markets match that search.</h3>
+        <p>Try a neighborhood or a day, or clear your search.</p>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="card">
+        <span class="small-title">At a glance</span>
+        <h2>Weekly market schedule</h2>
+        <p class="muted">SNAP doubling means SNAP dollars go twice as far on fresh food.</p>
+
+        <div class="table-wrap">
+          <table class="schedule">
+            <caption>Bridgeport farmers' markets. Seasonal, so check before you go.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Market</th>
+                <th scope="col">Day</th>
+                <th scope="col">Hours</th>
+                <th scope="col">Location</th>
+                <th scope="col">Benefits accepted</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>East Side Farmers Market</td>
+                <td>Wednesday</td>
+                <td>10 AM–2 PM</td>
+                <td>752 East Main St</td>
+                <td>SNAP/EBT, benefit doubling, Senior FMNP</td>
+              </tr>
+              <tr>
+                <td>Downtown Bridgeport Farmers Market</td>
+                <td>Thursday</td>
+                <td>10:30 AM–2 PM</td>
+                <td>McLevy Green, 102 Bank St</td>
+                <td>SNAP/EBT, benefit doubling, Senior FMNP</td>
+              </tr>
+              <tr>
+                <td>Farmers' Market of Black Rock</td>
+                <td>Saturday</td>
+                <td>9 AM–1 PM</td>
+                <td>St. Ann's Field, 481 Brewster St</td>
+                <td>SNAP/EBT, Senior FMNP</td>
+              </tr>
+              <tr>
+                <td>Reservoir Community Farm Stand</td>
+                <td>Saturday</td>
+                <td>10 AM–2 PM</td>
+                <td>1469 Reservoir Ave</td>
+                <td>SNAP/EBT, benefit doubling, Senior FMNP</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-about">
+        <a class="logo light" href="index.html"><span class="logo-dot"></span> Organic Roots</a>
+        <p>A student web project connecting Bridgeport with local farmers and fresh food.</p>
+        <a class="footer-email" href="mailto:organicroots.group5@gmail.com">organicroots.group5@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="markets.html">Markets</a>
+        <a href="map.html">Map</a>
+        <a href="connect.html">Connect</a>
+        <a href="https://sdgs.un.org/goals" target="_blank" rel="noopener">UN Global Goals ↗</a>
+      </div>
+    </div>
+    <p class="credits">Photos from <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a>: Jason Ng, Land O'Lakes Inc., Jelly Marketing, Mick Kirchman. Photos are illustrative.</p>
+  </footer>
+</body>
+</html>

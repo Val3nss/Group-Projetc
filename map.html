@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive map of real farms and farmers' markets around Bridgeport, with distances from your location.">
+  <meta name="keywords" content="Bridgeport farms map, farmers markets near me, local farms">
+  <meta name="author" content="Luis Quechol Arias, Roberto Gonzalez, Valens Bayard">
+  <title>Organic Roots | Local Map</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="index.html"><span class="logo-dot"></span> Organic Roots</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="markets.html">Markets</a>
+        <a class="current" href="map.html">Map</a>
+        <a href="connect.html">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="page-top">
+        <div class="banner" style="--photo: url('images/farmer-stand.jpg')">
+          <span class="badge glass">Neighborhood Finder</span>
+          <h1>Local farmers &amp; markets near you.</h1>
+          <p>Use your location or filter the pins to find farms, orchards, and weekly markets around Bridgeport.</p>
+        </div>
+
+        <div class="card search-box">
+          <span class="field-title">Filter map pins</span>
+          <div class="chips">
+            <button type="button" class="chip active" data-map-filter="all">All Locations</button>
+            <button type="button" class="chip" data-map-filter="market">Farmers' Markets</button>
+            <button type="button" class="chip" data-map-filter="farm">Local Farms</button>
+          </div>
+          <button type="button" id="locate-btn" class="button wide">Use my location</button>
+          <p id="location-status" class="status">Distances are measured from downtown Bridgeport.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="map-layout">
+        <div class="card map-card">
+          <div id="local-map"></div>
+          <div class="legend">
+            <span><i class="dot market"></i> Farmers' Market</span>
+            <span><i class="dot farm"></i> Local Farm</span>
+            <span><i class="dot you"></i> Your Location</span>
+          </div>
+        </div>
+
+        <!-- script.js fills this list with a card for each place -->
+        <div id="map-locations-list" class="place-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-about">
+        <a class="logo light" href="index.html"><span class="logo-dot"></span> Organic Roots</a>
+        <p>A student web project connecting Bridgeport with local farmers and fresh food.</p>
+        <a class="footer-email" href="mailto:organicroots.group5@gmail.com">organicroots.group5@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="markets.html">Markets</a>
+        <a href="map.html">Map</a>
+        <a href="connect.html">Connect</a>
+        <a href="https://sdgs.un.org/goals" target="_blank" rel="noopener">UN Global Goals ↗</a>
+      </div>
+    </div>
+    <p class="credits">Photos from <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a>: Jason Ng, Land O'Lakes Inc., Jelly Marketing, Mick Kirchman. Photos are illustrative.</p>
+  </footer>
+</body>
+</html>
