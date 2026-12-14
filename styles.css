@@ -25,7 +25,8 @@
   --sage-border: #cddba2;
   --sand: #f6eee0;
   --terracotta: #df6944;
-  --terracotta-dark: #c95632;
+  --terracotta-dark: #963a20;
+  --terracotta-text: #b04528;  /* darker orange so small text and buttons are easy to read */
   --border: #e4ddd0;
   --white: #ffffff;
   --muted: #46665a;
@@ -122,7 +123,7 @@ nav a {
   transition: color 0.2s ease;
 }
 
-nav a:hover { color: var(--terracotta); }
+nav a:hover { color: var(--terracotta-text); }
 nav .current, nav .current:hover { background-color: var(--forest); color: var(--white); }
 
 
@@ -155,7 +156,7 @@ nav .current, nav .current:hover { background-color: var(--forest); color: var(-
 /* Small labels */
 .small-title {
   display: inline-block;
-  color: var(--terracotta);
+  color: var(--terracotta-text);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -168,7 +169,7 @@ nav .current, nav .current:hover { background-color: var(--forest); color: var(-
   border: 1px solid var(--border);
   border-radius: 999px;
   background-color: var(--white);
-  color: var(--terracotta);
+  color: var(--terracotta-text);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -184,7 +185,7 @@ nav .current, nav .current:hover { background-color: var(--forest); color: var(-
   margin-bottom: 16px;
   border-radius: 10px;
   background-color: var(--sand);
-  color: var(--terracotta);
+  color: var(--terracotta-text);
   font-size: 13px;
   font-weight: 800;
 }
@@ -204,7 +205,7 @@ nav .current, nav .current:hover { background-color: var(--forest); color: var(-
 
 
 /* Links and buttons */
-.link { color: var(--terracotta); font-size: 14px; font-weight: 700; text-decoration: none; }
+.link { color: var(--terracotta-text); font-size: 14px; font-weight: 700; text-decoration: none; }
 .link:hover { text-decoration: underline; }
 
 .button {
@@ -212,7 +213,7 @@ nav .current, nav .current:hover { background-color: var(--forest); color: var(-
   padding: 13px 24px;
   border: none;
   border-radius: var(--radius-sm);
-  background-color: var(--terracotta);
+  background-color: var(--terracotta-text);
   color: var(--white);
   font-family: inherit;
   font-size: 15px;
